@@ -1,0 +1,263 @@
+.service-card {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  background: var(--surface);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-card.electrical {
+  border-top: 4px solid #ffc107;
+}
+
+.service-card.plumbing {
+  border-top: 4px solid #17a2b8;
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.service-icon {
+  font-size: 32px;
+}
+
+.service-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.service-description {
+  color: #666;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.service-list {
+  margin: 15px 0;
+}
+
+.service-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.service-item:hover {
+  background: #f8f9fa;
+  border-color: #d4af37;
+  transform: translateY(-2px);
+}
+
+.service-item:last-child {
+  margin-bottom: 0;
+}
+
+.service-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.service-item-header h4 {
+  margin: 0;
+  color: #1a1a1a;
+  font-size: 16px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.service-meta {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.duration,
+.cost {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.duration {
+  background: rgba(52, 152, 219, 0.1);
+  color: #2980b9;
+}
+
+.cost {
+  background: rgba(212, 175, 55, 0.1);
+  color: #d4af37;
+}
+
+.service-item-desc {
+  color: #666;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.service-features {
+  margin: 15px 0;
+}
+
+.service-features h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.service-features ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.service-features li {
+  padding: 5px 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.service-features li::before {
+  content: "✓ ";
+  color: #28a745;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.book-btn:hover {
+  transform: scale(1.02);
+}
+
+.service-form {
+  margin-top: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 13px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.submit-btn,
+.cancel-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  background: #e9ecef;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #dee2e6;
+}
+  @media (max-width: 768px) {
+    .service-card {
+      padding: 18px;
+    }
+
+    .service-item {
+      padding: 14px;
+    }
+
+    .service-item-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .service-meta {
+      gap: 8px;
+      width: 100%;
+      justify-content: flex-start;
+    }
+
+    .form-actions {
+      flex-direction: column;
+    }
+
+    .submit-btn,
+    .cancel-btn,
+    .book-btn {
+      width: 100%;
+    }
+  }

@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-gold: #d4af37;
+  --primary-dark: #1a1a1a;
+  --primary-light: #f5f7fa;
+  --surface: #ffffff;
+  --surface-muted: #f8f9fa;
+  --text-primary: #1a1a1a;
+  --text-muted: #555555;
+  --bg: #f5f7fa;
+  --border: #e9ecef;
+  --shadow: rgba(0, 0, 0, 0.12);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+body.dark {
+  --surface: #161b23;
+  --surface-muted: #1f2937;
+  --text-primary: #f5f7fa;
+  --text-muted: #c1c9d6;
+  --bg: #0f172a;
+  --border: #2f384d;
+  --shadow: rgba(0, 0, 0, 0.35);
+}
+
+.app-main {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+body.dark .home-page,
+body.dark .dashboard,
+body.dark .login-page,
+body.dark .payment-modal,
+body.dark .service-card,
+body.dark .profile-container,
+body.dark .tracking-container,
+body.dark .service-history,
+body.dark .support-chat,
+body.dark .history-card,
+body.dark .chat-window {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+body.dark .home-navbar,
+body.dark .navbar {
+  background: #0f172a;
+  border-color: #b794f4;
+}
+
+body.dark .card,
+body.dark .service-card,
+body.dark .payment-modal,
+body.dark .profile-container,
+body.dark .tracking-container,
+body.dark .service-history,
+body.dark .support-chat {
+  border-color: #374151;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+body.dark .section-header h2,
+body.dark .service-header h3,
+body.dark .dashboard-header h1,
+body.dark .dashboard-header p,
+body.dark .history-header h2,
+body.dark .support-header h2,
+body.dark .support-header p,
+body.dark .history-card h3,
+body.dark .login-header h1,
+body.dark .login-header p {
+  color: #f8fafc;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select {
+  background: #1f2937;
+  border-color: #374151;
+  color: #f8fafc;
+}
+
+body.dark .form-group label,
+body.dark .summary-label,
+body.dark .detail-label,
+body.dark .profile-info p,
+body.dark .detail-value,
+body.dark .service-item-desc,
+body.dark .request-details p,
+body.dark .progress-text,
+body.dark .history-details div p,
+body.dark .history-date,
+body.dark .chat-message p {
+  color: #cbd5e1;
+}
+
+body.dark .service-item,
+body.dark .history-card,
+body.dark .request-card,
+body.dark .payment-summary,
+body.dark .payment-form,
+body.dark .chat-window {
+  background: #1f2937;
+}
+
+body.dark .method-tab,
+body.dark .location-bar,
+body.dark .search-bar,
+body.dark .form-group input,
+body.dark .form-group select,
+body.dark .form-group textarea,
+body.dark .chat-input-group input,
+body.dark .notif-dropdown {
+  background: #111827;
+}
+
+body.dark .search-input::placeholder,
+body.dark .location-input::placeholder {
+  color: rgba(248, 250, 252, 0.6);
+}
